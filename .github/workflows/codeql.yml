@@ -28,4 +28,4 @@ jobs:
         run: make build
 
       - name: Analyze
-        uses: github/codeql-action/analyze@24c7eb380a2dc368f2d129e4c65e51d172983a1e # v4
+        uses: github/codeql-action/analyze@c60d3bc058316249d5b6ec22aad4de364ba787c1 # v4
